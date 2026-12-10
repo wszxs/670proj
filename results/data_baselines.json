@@ -1,0 +1,81 @@
+{
+  "clean_class_type_missing": 3155,
+  "clean_registration_missing": 5064,
+  "clean_rows": 18219,
+  "clean_zero_attendance": 0,
+  "cohort_rules": {
+    "named_lesson": 18100,
+    "outside_cohort": 406,
+    "reviewed_lesson": 201,
+    "water_test": 114
+  },
+  "conflicting_keys": 41,
+  "raw_class_type_missing": 3571,
+  "raw_rows": 18821,
+  "snapshot_sha256": "1e123f0b5955cf4e6bfe8154f9f49787282e9a8d4f01ed03ea9f27e8543fc523",
+  "splits": {
+    "test": {
+      "first": "2026-01-02T10:00:00-05:00",
+      "last": "2026-08-28T14:00:00-04:00",
+      "n": 4859
+    },
+    "train": {
+      "first": "2021-11-29T13:45:00-05:00",
+      "last": "2024-12-31T16:00:00-05:00",
+      "n": 9577
+    },
+    "validation": {
+      "first": "2025-01-02T08:30:00-05:00",
+      "last": "2025-12-31T16:00:00-05:00",
+      "n": 3783
+    }
+  },
+  "validation_history_sources": {
+    "class_type": 660,
+    "pool_type": 3123
+  },
+  "validation_metrics": {
+    "pool_type_mean": {
+      "mae": 5.187051103110315,
+      "n": 3783,
+      "rmse": 7.131766984065871
+    },
+    "training_median": {
+      "mae": 5.003172085646312,
+      "n": 3783,
+      "rmse": 6.803518705229145
+    }
+  },
+  "year_counts": {
+    "2021": {
+      "kept": 75
+    },
+    "2022": {
+      "kept": 1164
+    },
+    "2023": {
+      "conflicting_key": 2,
+      "kept": 3958,
+      "outside_cohort": 44,
+      "water_test": 18
+    },
+    "2024": {
+      "conflicting_key": 60,
+      "kept": 4380,
+      "outside_cohort": 73,
+      "water_test": 47
+    },
+    "2025": {
+      "conflicting_key": 14,
+      "kept": 3783,
+      "outside_cohort": 152,
+      "water_test": 37
+    },
+    "2026": {
+      "conflicting_key": 6,
+      "kept": 4859,
+      "outside_cohort": 137,
+      "water_test": 12
+    }
+  }
+}

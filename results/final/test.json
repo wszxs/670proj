@@ -1,0 +1,32 @@
+{
+  "primary_model": "knn_mean",
+  "training_n": 9577,
+  "test_n": 4859,
+  "metrics": {
+    "training_median": {
+      "mae": 4.5857172257666186,
+      "rmse": 6.002160549466871
+    },
+    "pool_type_mean": {
+      "mae": 4.7368178488405395,
+      "rmse": 5.996076961791408
+    },
+    "poisson_mean": {
+      "mae": 5.434369153330746,
+      "rmse": 6.6058605742759555
+    },
+    "forest_mean": {
+      "mae": 5.040595101296843,
+      "rmse": 6.237968849687517
+    },
+    "knn_mean": {
+      "mae": 4.931055129857226,
+      "rmse": 6.1132224578283445
+    }
+  },
+  "primary_mae_minus_baseline_mae": {
+    "training_median": 0.3453379040906075,
+    "pool_type_mean": 0.19423728101668658
+  },
+  "success": false
+}

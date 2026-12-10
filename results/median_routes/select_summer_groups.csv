@@ -1,0 +1,329 @@
+pool,class_type,jan_jun_n,jul_aug_n,jan_jun_gap,jul_aug_gap,within,mix,exclusive,year,method
+asser levy recreation center,adult,22.0,0.0,0.8181818181818182,,0.0,0.0,-0.008737864077669903,2024,weighted_median
+asser levy recreation center,level 1,21.0,0.0,0.6190476190476191,,0.0,0.0,-0.006310679611650486,2024,weighted_median
+asser levy recreation center,level 2,21.0,0.0,0.7142857142857143,,0.0,0.0,-0.007281553398058253,2024,weighted_median
+asser levy recreation center,seniors,13.0,0.0,-0.6923076923076923,,0.0,0.0,0.004368932038834951,2024,weighted_median
+asser levy recreation center,tot,21.0,0.0,0.0,,0.0,0.0,0.0,2024,weighted_median
+asser levy recreation center,unknown,80.0,0.0,-0.0375,,0.0,0.0,0.0014563106796116503,2024,weighted_median
+astoria pool,level 1,0.0,65.0,,-1.476923076923077,0.0,0.0,-0.08751139471285324,2024,weighted_median
+astoria pool,level 2,0.0,40.0,,-0.925,0.0,0.0,-0.03372835004557885,2024,weighted_median
+astoria pool,level 3,0.0,8.0,,0.0,0.0,0.0,0.0,2024,weighted_median
+astoria pool,level 4,0.0,4.0,,0.0,0.0,0.0,0.0,2024,weighted_median
+astoria pool,level 5,0.0,4.0,,1.0,0.0,0.0,0.0036463081130355514,2024,weighted_median
+astoria pool,tot,0.0,26.0,,-0.38461538461538464,0.0,0.0,-0.009115770282588878,2024,weighted_median
+chelsea recreation center,level 1,0.0,14.0,,-0.7142857142857143,0.0,0.0,-0.00911577028258888,2024,weighted_median
+constance baker motley recreation center,adult,24.0,0.0,0.8333333333333334,,0.0,0.0,-0.00970873786407767,2024,weighted_median
+constance baker motley recreation center,level 1,24.0,7.0,0.16666666666666666,-2.0,-0.019534151687597538,0.004830325719157573,0.0,2024,weighted_median
+constance baker motley recreation center,level 2,24.0,13.0,0.75,-0.46153846153846156,-0.014236174698733664,2.884845151043331e-05,0.0,2024,weighted_median
+constance baker motley recreation center,seniors,22.0,0.0,-0.8181818181818182,,0.0,0.0,0.008737864077669903,2024,weighted_median
+constance baker motley recreation center,tot,22.0,0.0,0.0,,0.0,0.0,0.0,2024,weighted_median
+constance baker motley recreation center,unknown,46.0,0.0,0.6739130434782609,,0.0,0.0,-0.015048543689320387,2024,weighted_median
+crotona pool,level 1,0.0,64.0,,-2.53125,0.0,0.0,-0.14767547857793983,2024,weighted_median
+crotona pool,level 2,0.0,26.0,,-1.8461538461538463,0.0,0.0,-0.04375569735642662,2024,weighted_median
+crotona pool,level 3,0.0,8.0,,0.0,0.0,0.0,0.0,2024,weighted_median
+crotona pool,level 4,0.0,4.0,,0.0,0.0,0.0,0.0,2024,weighted_median
+crotona pool,level 5,0.0,4.0,,0.5,0.0,0.0,0.0018231540565177757,2024,weighted_median
+crotona pool,tot,0.0,12.0,,-0.16666666666666666,0.0,0.0,-0.0018231540565177757,2024,weighted_median
+fisher pool,level 1,0.0,66.0,,-0.13636363636363635,0.0,0.0,-0.00820419325432999,2024,weighted_median
+fisher pool,level 2,0.0,28.0,,-1.0,0.0,0.0,-0.02552415679124886,2024,weighted_median
+fisher pool,level 3,0.0,6.0,,0.0,0.0,0.0,0.0,2024,weighted_median
+fisher pool,level 4,0.0,3.0,,0.0,0.0,0.0,0.0,2024,weighted_median
+fisher pool,level 5,0.0,3.0,,1.0,0.0,0.0,0.0027347310847766638,2024,weighted_median
+fisher pool,tot,0.0,14.0,,0.42857142857142855,0.0,0.0,0.005469462169553327,2024,weighted_median
+flushing meadows corona park aquatics center,adult,219.0,47.0,-0.4840182648401826,-0.0425531914893617,0.03292331734802944,0.016709839275064437,0.0,2024,weighted_median
+flushing meadows corona park aquatics center,level 1,194.0,27.0,-0.6597938144329897,1.6296296296296295,0.13597725714377282,-0.03373194557028467,0.0,2024,weighted_median
+flushing meadows corona park aquatics center,level 2,153.0,27.0,-0.3202614379084967,0.7777777777777778,0.054289487918610914,-0.01135996255818397,0.0,2024,weighted_median
+flushing meadows corona park aquatics center,level 3,95.0,35.0,0.21052631578947367,0.9428571428571428,0.028568848353947678,-0.00819554428548205,0.0,2024,weighted_median
+flushing meadows corona park aquatics center,level 4,79.0,28.0,0.08860759493670886,1.0,0.029106989477934227,-0.006980890939112548,0.0,2024,weighted_median
+flushing meadows corona park aquatics center,level 5,77.0,27.0,-1.2987012987012987,0.07407407407407407,0.04255001044258595,0.007816832934320169,0.0,2024,weighted_median
+flushing meadows corona park aquatics center,level 6,4.0,14.0,1.0,1.1428571428571428,0.001050273283459997,0.011593211595866675,0.0,2024,weighted_median
+flushing meadows corona park aquatics center,tot,34.0,19.0,0.0,1.263157894736842,0.02136304288790584,0.0005148057903074719,0.0,2024,weighted_median
+flushing meadows corona park aquatics center,unknown,15.0,0.0,-1.0,,0.0,0.0,0.007281553398058253,2024,weighted_median
+gertrude ederle recreation center,adult,12.0,0.0,-2.0,,0.0,0.0,0.011650485436893204,2024,weighted_median
+gertrude ederle recreation center,level 1,12.0,7.0,-1.0,-1.4285714285714286,-0.0026156318391983182,-0.0006748957249439588,0.0,2024,weighted_median
+gertrude ederle recreation center,level 2,12.0,7.0,-0.6666666666666666,-0.7142857142857143,-0.0002906257599109246,-0.0003837642357524471,0.0,2024,weighted_median
+gertrude ederle recreation center,seniors,24.0,0.0,-1.0833333333333333,,0.0,0.0,0.01262135922330097,2024,weighted_median
+gertrude ederle recreation center,tot,24.0,0.0,0.0,,0.0,0.0,0.0,2024,weighted_median
+gertrude ederle recreation center,unknown,59.0,0.0,-0.3389830508474576,,0.0,0.0,0.009708737864077669,2024,weighted_median
+hamilton fish pool,level 1,0.0,65.0,,-2.476923076923077,0.0,0.0,-0.14676390154968097,2024,weighted_median
+hamilton fish pool,level 2,0.0,39.0,,-1.6666666666666667,0.0,0.0,-0.059252506836827715,2024,weighted_median
+hamilton fish pool,level 3,0.0,8.0,,0.0,0.0,0.0,0.0,2024,weighted_median
+hamilton fish pool,level 4,0.0,4.0,,0.0,0.0,0.0,0.0,2024,weighted_median
+hamilton fish pool,level 5,0.0,3.0,,-0.3333333333333333,0.0,0.0,-0.0009115770282588879,2024,weighted_median
+hamilton fish pool,tot,0.0,26.0,,0.0,0.0,0.0,0.0,2024,weighted_median
+lyons pool,level 1,0.0,69.0,,-1.8115942028985508,0.0,0.0,-0.113947128532361,2024,weighted_median
+lyons pool,level 2,0.0,14.0,,-2.142857142857143,0.0,0.0,-0.027347310847766634,2024,weighted_median
+lyons pool,level 3,0.0,10.0,,0.0,0.0,0.0,0.0,2024,weighted_median
+lyons pool,level 4,0.0,5.0,,0.0,0.0,0.0,0.0,2024,weighted_median
+lyons pool,level 5,0.0,5.0,,1.0,0.0,0.0,0.004557885141294439,2024,weighted_median
+lyons pool,tot,0.0,14.0,,-0.5714285714285714,0.0,0.0,-0.007292616226071103,2024,weighted_median
+metropolitan pool & recreation center,adult,24.0,0.0,-0.5,,0.0,0.0,0.005825242718446602,2024,weighted_median
+metropolitan pool & recreation center,level 1,24.0,0.0,-1.25,,0.0,0.0,0.014563106796116505,2024,weighted_median
+metropolitan pool & recreation center,level 2,24.0,0.0,-1.4166666666666667,,0.0,0.0,0.01650485436893204,2024,weighted_median
+metropolitan pool & recreation center,tot,23.0,0.0,-1.0434782608695652,,0.0,0.0,0.011650485436893203,2024,weighted_median
+metropolitan pool & recreation center,unknown,80.0,0.0,-1.7875,,0.0,0.0,0.06941747572815533,2024,weighted_median
+offsite locations,adult,2.0,0.0,1.0,,0.0,0.0,-0.000970873786407767,2024,weighted_median
+offsite locations,level 1,1.0,0.0,-1.0,,0.0,0.0,0.0004854368932038835,2024,weighted_median
+offsite locations,level 2,1.0,0.0,-1.0,,0.0,0.0,0.0004854368932038835,2024,weighted_median
+offsite locations,tot,2.0,0.0,0.5,,0.0,0.0,-0.0004854368932038835,2024,weighted_median
+offsite locations,unknown,40.0,0.0,-2.0,,0.0,0.0,0.038834951456310676,2024,weighted_median
+red hook pool,level 1,0.0,63.0,,-2.7777777777777777,0.0,0.0,-0.15952597994530537,2024,weighted_median
+red hook pool,level 2,0.0,38.0,,-2.8947368421052633,0.0,0.0,-0.10027347310847767,2024,weighted_median
+red hook pool,level 3,0.0,8.0,,-0.875,0.0,0.0,-0.006381039197812215,2024,weighted_median
+red hook pool,level 4,0.0,4.0,,0.0,0.0,0.0,0.0,2024,weighted_median
+red hook pool,level 5,0.0,4.0,,1.0,0.0,0.0,0.0036463081130355514,2024,weighted_median
+red hook pool,tot,0.0,26.0,,-0.23076923076923078,0.0,0.0,-0.0054694621695533276,2024,weighted_median
+roy wilkins recreation center,adult,23.0,0.0,-1.0434782608695652,,0.0,0.0,0.011650485436893203,2024,weighted_median
+roy wilkins recreation center,level 1,24.0,21.0,-0.6666666666666666,-1.2380952380952381,-0.008798172294379958,-0.00713584014908899,0.0,2024,weighted_median
+roy wilkins recreation center,level 2,24.0,0.0,-0.5,,0.0,0.0,0.005825242718446602,2024,weighted_median
+roy wilkins recreation center,tot,23.0,0.0,0.13043478260869565,,0.0,0.0,-0.0014563106796116503,2024,weighted_median
+roy wilkins recreation center,unknown,174.0,0.0,-0.12643678160919541,,0.0,0.0,0.010679611650485437,2024,weighted_median
+st. john's recreation center,adult,24.0,0.0,0.9166666666666666,,0.0,0.0,-0.010679611650485437,2024,weighted_median
+st. john's recreation center,level 1,24.0,7.0,0.8333333333333334,-2.5714285714285716,-0.03069652408051042,0.0045793997077727645,0.0,2024,weighted_median
+st. john's recreation center,level 2,24.0,7.0,0.3333333333333333,-2.0,-0.021036778740489658,0.004391205199234157,0.0,2024,weighted_median
+st. john's recreation center,seniors,13.0,0.0,0.07692307692307693,,0.0,0.0,-0.0004854368932038835,2024,weighted_median
+st. john's recreation center,tot,15.0,0.0,0.0,,0.0,0.0,0.0,2024,weighted_median
+st. john's recreation center,unknown,81.0,0.0,0.1111111111111111,,0.0,0.0,-0.004368932038834951,2024,weighted_median
+wagner college,level 1,18.0,0.0,-0.5,,0.0,0.0,0.004368932038834952,2024,weighted_median
+wagner college,level 2,18.0,0.0,-0.6111111111111112,,0.0,0.0,0.005339805825242719,2024,weighted_median
+wagner college,unknown,1.0,0.0,-3.0,,0.0,0.0,0.0014563106796116505,2024,weighted_median
+asser levy recreation center,adult,33.0,0.0,0.030303030303030304,,0.0,0.0,-0.0005543237250554324,2025,weighted_median
+asser levy recreation center,level 1,19.0,0.0,-1.2105263157894737,,0.0,0.0,0.012749445676274944,2025,weighted_median
+asser levy recreation center,level 2,12.0,0.0,0.0,,0.0,0.0,0.0,2025,weighted_median
+asser levy recreation center,tot,26.0,0.0,0.46153846153846156,,0.0,0.0,-0.0066518847006651885,2025,weighted_median
+asser levy recreation center,unknown,64.0,0.0,-0.125,,0.0,0.0,0.004434589800443459,2025,weighted_median
+astoria pool,level 1,0.0,56.0,,-3.392857142857143,0.0,0.0,-0.14925373134328357,2025,weighted_median
+astoria pool,level 2,0.0,27.0,,-4.0,0.0,0.0,-0.08483896307934014,2025,weighted_median
+astoria pool,level 3,0.0,8.0,,0.5,0.0,0.0,0.003142183817753339,2025,weighted_median
+astoria pool,level 4,0.0,7.0,,4.0,0.0,0.0,0.02199528672427337,2025,weighted_median
+astoria pool,level 5,0.0,5.0,,2.8,0.0,0.0,0.010997643362136683,2025,weighted_median
+astoria pool,tot,0.0,13.0,,-0.7692307692307693,0.0,0.0,-0.007855459544383348,2025,weighted_median
+chelsea recreation center,adult,6.0,0.0,1.0,,0.0,0.0,-0.0033259423503325942,2025,weighted_median
+chelsea recreation center,level 1,1.0,0.0,0.0,,0.0,0.0,0.0,2025,weighted_median
+chelsea recreation center,level 2,2.0,0.0,1.0,,0.0,0.0,-0.0011086474501108647,2025,weighted_median
+chelsea recreation center,tot,1.0,0.0,0.0,,0.0,0.0,0.0,2025,weighted_median
+chelsea recreation center,unknown,3.0,0.0,2.0,,0.0,0.0,-0.0033259423503325942,2025,weighted_median
+constance baker motley recreation center,adult,33.0,0.0,-0.5151515151515151,,0.0,0.0,0.00942350332594235,2025,weighted_median
+constance baker motley recreation center,level 1,14.0,0.0,0.5714285714285714,,0.0,0.0,-0.004434589800443459,2025,weighted_median
+constance baker motley recreation center,level 2,15.0,0.0,-0.5333333333333333,,0.0,0.0,0.004434589800443459,2025,weighted_median
+constance baker motley recreation center,tot,14.0,0.0,-0.5714285714285714,,0.0,0.0,0.004434589800443459,2025,weighted_median
+constance baker motley recreation center,unknown,36.0,0.0,-0.9166666666666666,,0.0,0.0,0.018292682926829267,2025,weighted_median
+crotona pool,level 1,0.0,63.0,,1.5873015873015872,0.0,0.0,0.07855459544383346,2025,weighted_median
+crotona pool,level 2,0.0,27.0,,2.740740740740741,0.0,0.0,0.05813040062843676,2025,weighted_median
+crotona pool,level 3,0.0,10.0,,3.6,0.0,0.0,0.028279654359780047,2025,weighted_median
+crotona pool,level 4,0.0,6.0,,3.0,0.0,0.0,0.014139827179890024,2025,weighted_median
+crotona pool,level 5,0.0,5.0,,2.2,0.0,0.0,0.008641005498821682,2025,weighted_median
+crotona pool,tot,0.0,14.0,,1.4285714285714286,0.0,0.0,0.015710919088766692,2025,weighted_median
+faber pool,level 1,0.0,44.0,,-0.9545454545454546,0.0,0.0,-0.032992930086410056,2025,weighted_median
+faber pool,level 2,0.0,20.0,,-0.9,0.0,0.0,-0.014139827179890024,2025,weighted_median
+faber pool,level 3,0.0,10.0,,1.8,0.0,0.0,0.014139827179890024,2025,weighted_median
+faber pool,level 4,0.0,5.0,,1.0,0.0,0.0,0.003927729772191673,2025,weighted_median
+faber pool,level 5,0.0,5.0,,1.0,0.0,0.0,0.003927729772191673,2025,weighted_median
+faber pool,tot,0.0,24.0,,-0.375,0.0,0.0,-0.007069913589945012,2025,weighted_median
+fisher pool,level 1a,0.0,28.0,,0.42857142857142855,0.0,0.0,0.009426551453260015,2025,weighted_median
+fisher pool,level 1b,0.0,35.0,,-0.45714285714285713,0.0,0.0,-0.012568735271013353,2025,weighted_median
+fisher pool,level 2a,0.0,14.0,,1.0,0.0,0.0,0.010997643362136685,2025,weighted_median
+fisher pool,level 2b,0.0,14.0,,0.5714285714285714,0.0,0.0,0.006284367635506677,2025,weighted_median
+fisher pool,level 3,0.0,10.0,,2.1,0.0,0.0,0.016496465043205028,2025,weighted_median
+fisher pool,level 4,0.0,5.0,,2.0,0.0,0.0,0.007855459544383346,2025,weighted_median
+fisher pool,level 5,0.0,5.0,,1.6,0.0,0.0,0.006284367635506678,2025,weighted_median
+fisher pool,tot,0.0,28.0,,0.0,0.0,0.0,0.0,2025,weighted_median
+flushing meadows corona park aquatics center,adult,292.0,0.0,-2.0753424657534247,,0.0,0.0,0.33592017738359203,2025,weighted_median
+flushing meadows corona park aquatics center,level 1,136.0,0.0,0.08823529411764706,,0.0,0.0,-0.006651884700665189,2025,weighted_median
+flushing meadows corona park aquatics center,level 1a,1.0,0.0,0.0,,0.0,0.0,0.0,2025,weighted_median
+flushing meadows corona park aquatics center,level 1b,1.0,0.0,0.0,,0.0,0.0,0.0,2025,weighted_median
+flushing meadows corona park aquatics center,level 2,144.0,0.0,-0.2152777777777778,,0.0,0.0,0.017184035476718405,2025,weighted_median
+flushing meadows corona park aquatics center,level 2a,1.0,0.0,-2.0,,0.0,0.0,0.0011086474501108647,2025,weighted_median
+flushing meadows corona park aquatics center,level 2b,1.0,0.0,-3.0,,0.0,0.0,0.0016629711751662971,2025,weighted_median
+flushing meadows corona park aquatics center,level 3,146.0,0.0,0.5136986301369864,,0.0,0.0,-0.04157427937915743,2025,weighted_median
+flushing meadows corona park aquatics center,level 4,99.0,0.0,0.1717171717171717,,0.0,0.0,-0.009423503325942351,2025,weighted_median
+flushing meadows corona park aquatics center,level 5,98.0,0.0,-1.336734693877551,,0.0,0.0,0.07261640798226164,2025,weighted_median
+flushing meadows corona park aquatics center,level 6,56.0,0.0,1.3928571428571428,,0.0,0.0,-0.043237250554323724,2025,weighted_median
+flushing meadows corona park aquatics center,tot,67.0,0.0,-1.835820895522388,,0.0,0.0,0.06818181818181818,2025,weighted_median
+flushing meadows corona park aquatics center,unknown,30.0,0.0,-1.3333333333333333,,0.0,0.0,0.022172949002217293,2025,weighted_median
+gertrude ederle recreation center,adult,34.0,0.0,-0.7058823529411765,,0.0,0.0,0.013303769401330379,2025,weighted_median
+gertrude ederle recreation center,level 1,23.0,0.0,-0.43478260869565216,,0.0,0.0,0.005543237250554323,2025,weighted_median
+gertrude ederle recreation center,level 2,12.0,0.0,-0.5,,0.0,0.0,0.0033259423503325942,2025,weighted_median
+gertrude ederle recreation center,seniors,2.0,0.0,-1.0,,0.0,0.0,0.0011086474501108647,2025,weighted_median
+gertrude ederle recreation center,tot,34.0,0.0,-0.23529411764705882,,0.0,0.0,0.004434589800443459,2025,weighted_median
+gertrude ederle recreation center,unknown,55.0,0.0,-1.0,,0.0,0.0,0.03048780487804878,2025,weighted_median
+gottesman pool,level 1,0.0,87.0,,-1.206896551724138,0.0,0.0,-0.08248232521602514,2025,weighted_median
+gottesman pool,level 2,0.0,42.0,,-1.5238095238095237,0.0,0.0,-0.050274941084053414,2025,weighted_median
+gottesman pool,level 3,0.0,13.0,,-1.3846153846153846,0.0,0.0,-0.014139827179890024,2025,weighted_median
+gottesman pool,level 4,0.0,5.0,,-0.6,0.0,0.0,-0.0023566378633150037,2025,weighted_median
+gottesman pool,level 5,0.0,5.0,,1.0,0.0,0.0,0.003927729772191673,2025,weighted_median
+gottesman pool,tot,0.0,42.0,,-0.23809523809523808,0.0,0.0,-0.007855459544383346,2025,weighted_median
+hamilton fish pool,level 1,0.0,21.0,,0.47619047619047616,0.0,0.0,0.007855459544383346,2025,weighted_median
+hamilton fish pool,level 1a,0.0,18.0,,0.7777777777777778,0.0,0.0,0.010997643362136685,2025,weighted_median
+hamilton fish pool,level 1b,0.0,18.0,,1.8888888888888888,0.0,0.0,0.02670856245090338,2025,weighted_median
+hamilton fish pool,level 2a,0.0,28.0,,0.8571428571428571,0.0,0.0,0.01885310290652003,2025,weighted_median
+hamilton fish pool,level 2b,0.0,20.0,,0.9,0.0,0.0,0.014139827179890024,2025,weighted_median
+hamilton fish pool,level 3,0.0,10.0,,4.0,0.0,0.0,0.031421838177533384,2025,weighted_median
+hamilton fish pool,level 4,0.0,8.0,,2.0,0.0,0.0,0.012568735271013355,2025,weighted_median
+hamilton fish pool,level 5,0.0,5.0,,2.0,0.0,0.0,0.007855459544383346,2025,weighted_median
+hamilton fish pool,tot,0.0,14.0,,-0.5714285714285714,0.0,0.0,-0.006284367635506677,2025,weighted_median
+kosciuszko pool,level 1,0.0,66.0,,-1.3636363636363635,0.0,0.0,-0.07069913589945011,2025,weighted_median
+kosciuszko pool,level 2,0.0,28.0,,-1.0,0.0,0.0,-0.02199528672427337,2025,weighted_median
+kosciuszko pool,level 3,0.0,6.0,,2.0,0.0,0.0,0.009426551453260016,2025,weighted_median
+kosciuszko pool,level 4,0.0,4.0,,1.0,0.0,0.0,0.003142183817753339,2025,weighted_median
+kosciuszko pool,level 5,0.0,2.0,,1.0,0.0,0.0,0.0015710919088766694,2025,weighted_median
+kosciuszko pool,tot,0.0,11.0,,-0.09090909090909091,0.0,0.0,-0.0007855459544383346,2025,weighted_median
+lyons pool,level 1,0.0,32.0,,2.0,0.0,0.0,0.05027494108405342,2025,weighted_median
+lyons pool,level 2,0.0,28.0,,-1.5,0.0,0.0,-0.032992930086410056,2025,weighted_median
+lyons pool,level 3,0.0,5.0,,4.0,0.0,0.0,0.015710919088766692,2025,weighted_median
+lyons pool,level 4,0.0,8.0,,1.875,0.0,0.0,0.011783189316575021,2025,weighted_median
+lyons pool,level 5,0.0,5.0,,2.0,0.0,0.0,0.007855459544383346,2025,weighted_median
+lyons pool,tot,0.0,20.0,,0.8,0.0,0.0,0.012568735271013355,2025,weighted_median
+mccarren park pool,level 1,0.0,60.0,,-1.05,0.0,0.0,-0.04948939512961508,2025,weighted_median
+mccarren park pool,level 2,0.0,17.0,,0.47058823529411764,0.0,0.0,0.006284367635506678,2025,weighted_median
+mccarren park pool,level 3,0.0,9.0,,2.0,0.0,0.0,0.014139827179890024,2025,weighted_median
+mccarren park pool,level 4,0.0,5.0,,0.2,0.0,0.0,0.0007855459544383347,2025,weighted_median
+mccarren park pool,level 5,0.0,5.0,,0.6,0.0,0.0,0.0023566378633150037,2025,weighted_median
+mccarren park pool,tot,0.0,9.0,,0.7777777777777778,0.0,0.0,0.0054988216810683424,2025,weighted_median
+offsite locations,adult,9.0,0.0,-1.1111111111111112,,0.0,0.0,0.005543237250554324,2025,weighted_median
+offsite locations,level 1,8.0,0.0,-0.125,,0.0,0.0,0.0005543237250554324,2025,weighted_median
+offsite locations,level 2,8.0,0.0,0.25,,0.0,0.0,-0.0011086474501108647,2025,weighted_median
+offsite locations,tot,8.0,0.0,0.75,,0.0,0.0,-0.0033259423503325942,2025,weighted_median
+offsite locations,unknown,21.0,0.0,-1.7619047619047619,,0.0,0.0,0.020509977827050996,2025,weighted_median
+roy wilkins recreation center,adult,2.0,0.0,2.0,,0.0,0.0,-0.0022172949002217295,2025,weighted_median
+roy wilkins recreation center,level 1,2.0,0.0,1.0,,0.0,0.0,-0.0011086474501108647,2025,weighted_median
+roy wilkins recreation center,level 2,2.0,0.0,1.0,,0.0,0.0,-0.0011086474501108647,2025,weighted_median
+roy wilkins recreation center,tot,2.0,0.0,-2.0,,0.0,0.0,0.0022172949002217295,2025,weighted_median
+roy wilkins recreation center,unknown,11.0,0.0,0.45454545454545453,,0.0,0.0,-0.002771618625277162,2025,weighted_median
+st. john's recreation center,adult,20.0,0.0,-1.2,,0.0,0.0,0.013303769401330377,2025,weighted_median
+st. john's recreation center,level 1,44.0,0.0,-1.1136363636363635,,0.0,0.0,0.027161862527716185,2025,weighted_median
+st. john's recreation center,level 2,44.0,0.0,-1.0454545454545454,,0.0,0.0,0.025498891352549888,2025,weighted_median
+st. john's recreation center,tot,21.0,0.0,-0.2857142857142857,,0.0,0.0,0.003325942350332594,2025,weighted_median
+st. john's recreation center,unknown,59.0,0.0,-1.5084745762711864,,0.0,0.0,0.049334811529933485,2025,weighted_median
+van cortlandt pool,level 1,0.0,20.0,,0.6,0.0,0.0,0.009426551453260015,2025,weighted_median
+van cortlandt pool,level 1a,0.0,17.0,,0.23529411764705882,0.0,0.0,0.003142183817753339,2025,weighted_median
+van cortlandt pool,level 1b,0.0,17.0,,-0.35294117647058826,0.0,0.0,-0.004713275726630008,2025,weighted_median
+van cortlandt pool,level 2a,0.0,21.0,,2.761904761904762,0.0,0.0,0.04556166535742341,2025,weighted_median
+van cortlandt pool,level 2b,0.0,28.0,,1.0,0.0,0.0,0.02199528672427337,2025,weighted_median
+van cortlandt pool,level 3,0.0,5.0,,2.0,0.0,0.0,0.007855459544383346,2025,weighted_median
+van cortlandt pool,level 4,0.0,3.0,,1.0,0.0,0.0,0.002356637863315004,2025,weighted_median
+van cortlandt pool,level 5,0.0,4.0,,1.0,0.0,0.0,0.003142183817753339,2025,weighted_median
+van cortlandt pool,tot,0.0,14.0,,0.2857142857142857,0.0,0.0,0.0031421838177533384,2025,weighted_median
+wagner college,adult,10.0,0.0,-1.0,,0.0,0.0,0.005543237250554324,2025,weighted_median
+wagner college,level 1,11.0,0.0,-1.2727272727272727,,0.0,0.0,0.007760532150776054,2025,weighted_median
+wagner college,level 2,11.0,0.0,-0.45454545454545453,,0.0,0.0,0.002771618625277162,2025,weighted_median
+asser levy recreation center,adult,33.0,0.0,-0.27672763892453983,,0.0,0.0,0.005062090955936704,2025,monthly_mlp
+asser levy recreation center,level 1,19.0,0.0,0.7940056295621039,,0.0,0.0,-0.008362587007583133,2025,monthly_mlp
+asser levy recreation center,level 2,12.0,0.0,1.9864692364328278,,0.0,0.0,-0.013213764322169586,2025,monthly_mlp
+asser levy recreation center,tot,26.0,0.0,0.7884169492425495,,0.0,0.0,-0.011362993725225213,2025,monthly_mlp
+asser levy recreation center,unknown,64.0,0.0,-0.19982051679963822,,0.0,0.0,0.007088976205752132,2025,monthly_mlp
+astoria pool,level 1,0.0,56.0,,-3.9878057985763116,0.0,0.0,-0.17542586388081183,2025,monthly_mlp
+astoria pool,level 2,0.0,27.0,,-2.9872233822234704,0.0,0.0,-0.06335823355854964,2025,monthly_mlp
+astoria pool,level 3,0.0,8.0,,13.309934295446057,0.0,0.0,0.08364452031702158,2025,monthly_mlp
+astoria pool,level 4,0.0,7.0,,14.758235977758831,0.0,0.0,0.08115290796882312,2025,monthly_mlp
+astoria pool,level 5,0.0,5.0,,2.7934436094563515,0.0,0.0,0.01097189163180028,2025,monthly_mlp
+astoria pool,tot,0.0,13.0,,-1.532464749550961,0.0,0.0,-0.01564967929627847,2025,monthly_mlp
+chelsea recreation center,adult,6.0,0.0,-0.8248646727348442,,0.0,0.0,0.002743452348342054,2025,monthly_mlp
+chelsea recreation center,level 1,1.0,0.0,-0.4238893644856514,,0.0,0.0,0.00023497193153306618,2025,monthly_mlp
+chelsea recreation center,level 2,2.0,0.0,-0.1085212656752983,,0.0,0.0,0.00012031182447372316,2025,monthly_mlp
+chelsea recreation center,tot,1.0,0.0,-1.9338815299344212,,0.0,0.0,0.001071996413489147,2025,monthly_mlp
+chelsea recreation center,unknown,3.0,0.0,0.08600506500297318,,0.0,0.0,-0.00014302394401824808,2025,monthly_mlp
+constance baker motley recreation center,adult,33.0,0.0,1.311491519918907,,0.0,0.0,-0.023990698535101957,2025,monthly_mlp
+constance baker motley recreation center,level 1,14.0,0.0,-0.3294420494560777,,0.0,0.0,0.0025566456166214455,2025,monthly_mlp
+constance baker motley recreation center,level 2,15.0,0.0,0.1386290287078733,,0.0,0.0,-0.001152680393912472,2025,monthly_mlp
+constance baker motley recreation center,tot,14.0,0.0,-1.0965276005279458,,0.0,0.0,0.008509637698110445,2025,monthly_mlp
+constance baker motley recreation center,unknown,36.0,0.0,-0.3751180547565218,,0.0,0.0,0.007485726148134582,2025,monthly_mlp
+crotona pool,level 1,0.0,63.0,,4.693643456733312,0.0,0.0,0.23228557562780727,2025,monthly_mlp
+crotona pool,level 2,0.0,27.0,,9.291852379736442,0.0,0.0,0.19707778024578468,2025,monthly_mlp
+crotona pool,level 3,0.0,10.0,,22.713648086548325,0.0,0.0,0.17842614364924056,2025,monthly_mlp
+crotona pool,level 4,0.0,6.0,,4.913560610344611,0.0,0.0,0.023158965956062583,2025,monthly_mlp
+crotona pool,level 5,0.0,5.0,,-0.5398647806413756,0.0,0.0,-0.0021204429718828573,2025,monthly_mlp
+crotona pool,tot,0.0,14.0,,1.128512867909307,0.0,0.0,0.012410982050848625,2025,monthly_mlp
+faber pool,level 1,0.0,44.0,,-1.414560180457404,0.0,0.0,-0.048892889190986465,2025,monthly_mlp
+faber pool,level 2,0.0,20.0,,-1.7271642827921974,0.0,0.0,-0.027135338299955968,2025,monthly_mlp
+faber pool,level 3,0.0,10.0,,8.262027175859426,0.0,0.0,0.06490202023455952,2025,monthly_mlp
+faber pool,level 4,0.0,5.0,,2.2350541770196712,0.0,0.0,0.00877868883354152,2025,monthly_mlp
+faber pool,level 5,0.0,5.0,,-0.5004180715715751,0.0,0.0,-0.001965506958254419,2025,monthly_mlp
+faber pool,tot,0.0,24.0,,-0.32192953378888634,0.0,0.0,-0.006069370629169892,2025,monthly_mlp
+fisher pool,level 1a,0.0,28.0,,1.72942332475249,0.0,0.0,0.038039161895577156,2025,monthly_mlp
+fisher pool,level 1b,0.0,35.0,,-0.0191380401284651,0.0,0.0,-0.0005261833499577993,2025,monthly_mlp
+fisher pool,level 2a,0.0,14.0,,2.8317054373463497,0.0,0.0,0.03114208650655844,2025,monthly_mlp
+fisher pool,level 2b,0.0,14.0,,0.9269336181521027,0.0,0.0,0.010194085352811813,2025,monthly_mlp
+fisher pool,level 3,0.0,10.0,,7.751992774324665,0.0,0.0,0.06089546562705943,2025,monthly_mlp
+fisher pool,level 4,0.0,5.0,,-0.3515937528306683,0.0,0.0,-0.001380965250709616,2025,monthly_mlp
+fisher pool,level 5,0.0,5.0,,-0.5700866621894358,0.0,0.0,-0.002239146355810824,2025,monthly_mlp
+fisher pool,tot,0.0,28.0,,-0.19153327579541052,0.0,0.0,-0.004212829318359383,2025,monthly_mlp
+flushing meadows corona park aquatics center,adult,292.0,0.0,-2.2116388644339944,,0.0,0.0,0.3579814569926421,2025,monthly_mlp
+flushing meadows corona park aquatics center,level 1,136.0,0.0,0.14434747892169789,,0.0,0.0,-0.010882071581680107,2025,monthly_mlp
+flushing meadows corona park aquatics center,level 1a,1.0,0.0,-1.3633786951447764,,0.0,0.0,0.0007557531569538672,2025,monthly_mlp
+flushing meadows corona park aquatics center,level 1b,1.0,0.0,-1.742668289478594,,0.0,0.0,0.0009660023777597528,2025,monthly_mlp
+flushing meadows corona park aquatics center,level 2,144.0,0.0,-0.15741516020707033,,0.0,0.0,0.012565289950010048,2025,monthly_mlp
+flushing meadows corona park aquatics center,level 2a,1.0,0.0,-1.310762071365815,,0.0,0.0,0.0007265865140608731,2025,monthly_mlp
+flushing meadows corona park aquatics center,level 2b,1.0,0.0,-3.14302225994912,,0.0,0.0,0.00174225180706714,2025,monthly_mlp
+flushing meadows corona park aquatics center,level 3,146.0,0.0,0.05586529209906176,,0.0,0.0,-0.004521248695378613,2025,monthly_mlp
+flushing meadows corona park aquatics center,level 4,99.0,0.0,0.3372774029988347,,0.0,0.0,-0.018509125774326295,2025,monthly_mlp
+flushing meadows corona park aquatics center,level 5,98.0,0.0,-1.261205336644327,,0.0,0.0,0.06851337194631045,2025,monthly_mlp
+flushing meadows corona park aquatics center,level 6,56.0,0.0,1.4052669546331111,,0.0,0.0,-0.043622477527413654,2025,monthly_mlp
+flushing meadows corona park aquatics center,tot,67.0,0.0,-2.570511636000183,,0.0,0.0,0.095468004219519,2025,monthly_mlp
+flushing meadows corona park aquatics center,unknown,30.0,0.0,-0.7180722823484076,,0.0,0.0,0.011941335072312764,2025,monthly_mlp
+gertrude ederle recreation center,adult,34.0,0.0,0.8942093950102808,,0.0,0.0,-0.016853170415936557,2025,monthly_mlp
+gertrude ederle recreation center,level 1,23.0,0.0,-0.3636156245974163,,0.0,0.0,0.004635897652849543,2025,monthly_mlp
+gertrude ederle recreation center,level 2,12.0,0.0,1.2765901726500406,,0.0,0.0,-0.008491730638470337,2025,monthly_mlp
+gertrude ederle recreation center,seniors,2.0,0.0,-1.0,,0.0,0.0,0.0011086474501108647,2025,monthly_mlp
+gertrude ederle recreation center,tot,34.0,0.0,-1.4471415429071386,,0.0,0.0,0.027274286285389533,2025,monthly_mlp
+gertrude ederle recreation center,unknown,55.0,0.0,-1.2098156947309968,,0.0,0.0,0.036884624839359656,2025,monthly_mlp
+gottesman pool,level 1,0.0,87.0,,-1.572927920488968,0.0,0.0,-0.10749782331699938,2025,monthly_mlp
+gottesman pool,level 2,0.0,42.0,,-4.07710549757392,0.0,0.0,-0.13451565663637444,2025,monthly_mlp
+gottesman pool,level 3,0.0,13.0,,-4.744587323970124,0.0,0.0,-0.048452187911713754,2025,monthly_mlp
+gottesman pool,level 4,0.0,5.0,,-1.0093933879291561,0.0,0.0,-0.003964624461622765,2025,monthly_mlp
+gottesman pool,level 5,0.0,5.0,,-0.44987270529739937,0.0,0.0,-0.0017669784182930061,2025,monthly_mlp
+gottesman pool,tot,0.0,42.0,,-0.6550638628887682,0.0,0.0,-0.021612476230422832,2025,monthly_mlp
+hamilton fish pool,level 1,0.0,21.0,,4.465360306863461,0.0,0.0,0.07366266020748836,2025,monthly_mlp
+hamilton fish pool,level 1a,0.0,18.0,,1.4473960471055018,0.0,0.0,0.020465929966927757,2025,monthly_mlp
+hamilton fish pool,level 1b,0.0,18.0,,4.082549765021546,0.0,0.0,0.05772654813070528,2025,monthly_mlp
+hamilton fish pool,level 2a,0.0,28.0,,1.312943551458315,0.0,0.0,0.028878569867111407,2025,monthly_mlp
+hamilton fish pool,level 2b,0.0,20.0,,2.0571733891250035,0.0,0.0,0.03232008466810689,2025,monthly_mlp
+hamilton fish pool,level 3,0.0,10.0,,15.952423764544658,0.0,0.0,0.12531361951724004,2025,monthly_mlp
+hamilton fish pool,level 4,0.0,8.0,,4.9410504196830525,0.0,0.0,0.03105137734286286,2025,monthly_mlp
+hamilton fish pool,level 5,0.0,5.0,,1.0770260428234402,0.0,0.0,0.00423026725382341,2025,monthly_mlp
+hamilton fish pool,tot,0.0,14.0,,-0.2540543701028186,0.0,0.0,-0.00279399935698308,2025,monthly_mlp
+kosciuszko pool,level 1,0.0,66.0,,-1.6944235128284473,0.0,0.0,-0.08784913735010016,2025,monthly_mlp
+kosciuszko pool,level 2,0.0,28.0,,-2.0603746613008416,0.0,0.0,-0.04531853143473964,2025,monthly_mlp
+kosciuszko pool,level 3,0.0,6.0,,7.043821073941177,0.0,0.0,0.033199470890531865,2025,monthly_mlp
+kosciuszko pool,level 4,0.0,4.0,,2.4044697995804234,0.0,0.0,0.00755528609451822,2025,monthly_mlp
+kosciuszko pool,level 5,0.0,2.0,,-0.8576566293943184,0.0,0.0,-0.00134745739103585,2025,monthly_mlp
+kosciuszko pool,tot,0.0,11.0,,0.01964603366474662,0.0,0.0,0.0001697614849271114,2025,monthly_mlp
+lyons pool,level 1,0.0,32.0,,2.3352181325694024,0.0,0.0,0.05870147701666998,2025,monthly_mlp
+lyons pool,level 2,0.0,28.0,,-1.1698386624638526,0.0,0.0,-0.025730936802032894,2025,monthly_mlp
+lyons pool,level 3,0.0,5.0,,10.278141530726952,0.0,0.0,0.04036976249303594,2025,monthly_mlp
+lyons pool,level 4,0.0,8.0,,3.4390156676254247,0.0,0.0,0.02161203875962561,2025,monthly_mlp
+lyons pool,level 5,0.0,5.0,,0.6183993960880318,0.0,0.0,0.0024289057191203135,2025,monthly_mlp
+lyons pool,tot,0.0,20.0,,0.3716219364128781,0.0,0.0,0.0058385221745935285,2025,monthly_mlp
+mccarren park pool,level 1,0.0,60.0,,-0.41578747243239556,0.0,0.0,-0.019597210012524534,2025,monthly_mlp
+mccarren park pool,level 2,0.0,17.0,,4.239410353354077,0.0,0.0,0.05661427808878186,2025,monthly_mlp
+mccarren park pool,level 3,0.0,9.0,,8.42318314849758,0.0,0.0,0.059551177012158854,2025,monthly_mlp
+mccarren park pool,level 4,0.0,5.0,,0.26603530469743575,0.0,0.0,0.0010449147867142017,2025,monthly_mlp
+mccarren park pool,level 5,0.0,5.0,,-0.19435083101672782,0.0,0.0,-0.0007633575452345947,2025,monthly_mlp
+mccarren park pool,tot,0.0,9.0,,1.4221438975061973,0.0,0.0,0.01005443446783643,2025,monthly_mlp
+offsite locations,adult,9.0,0.0,-0.8907018577277029,,0.0,0.0,0.004443634545204726,2025,monthly_mlp
+offsite locations,level 1,8.0,0.0,-0.3758405697989786,,0.0,0.0,0.0016666987574234086,2025,monthly_mlp
+offsite locations,level 2,8.0,0.0,0.31468067512778486,,0.0,0.0,-0.0013954797123183365,2025,monthly_mlp
+offsite locations,tot,8.0,0.0,-0.24552591691043069,,0.0,0.0,0.001088806726875524,2025,monthly_mlp
+offsite locations,unknown,21.0,0.0,-2.675727125249792,,0.0,0.0,0.031147599573306893,2025,monthly_mlp
+roy wilkins recreation center,adult,2.0,0.0,1.0391346728845114,,0.0,0.0,-0.0011520340054152012,2025,monthly_mlp
+roy wilkins recreation center,level 1,2.0,0.0,0.4399136029481241,,0.0,0.0,-0.00048770909417752116,2025,monthly_mlp
+roy wilkins recreation center,level 2,2.0,0.0,1.0286843379787047,,0.0,0.0,-0.001140448268269074,2025,monthly_mlp
+roy wilkins recreation center,tot,2.0,0.0,-2.4293583151971054,,0.0,0.0,0.0026933019015488975,2025,monthly_mlp
+roy wilkins recreation center,unknown,11.0,0.0,0.7919833190343791,,0.0,0.0,-0.0048291665794779216,2025,monthly_mlp
+st. john's recreation center,adult,20.0,0.0,-0.2636141289316969,,0.0,0.0,0.002922551318533225,2025,monthly_mlp
+st. john's recreation center,level 1,44.0,0.0,-0.17188212856079724,,0.0,0.0,0.004192247038068225,2025,monthly_mlp
+st. john's recreation center,level 2,44.0,0.0,-0.27369145375401155,,0.0,0.0,0.006675401311073453,2025,monthly_mlp
+st. john's recreation center,tot,21.0,0.0,-0.9815941490319678,,0.0,0.0,0.01142653942886437,2025,monthly_mlp
+st. john's recreation center,unknown,59.0,0.0,-1.1142624405758064,,0.0,0.0,0.036442064298210966,2025,monthly_mlp
+van cortlandt pool,level 1,0.0,20.0,,2.9072584340233623,0.0,0.0,0.045675702027075604,2025,monthly_mlp
+van cortlandt pool,level 1a,0.0,17.0,,2.208778128668567,0.0,0.0,0.02949664429486696,2025,monthly_mlp
+van cortlandt pool,level 1b,0.0,17.0,,0.9441111901266268,0.0,0.0,0.012607926341046863,2025,monthly_mlp
+van cortlandt pool,level 2a,0.0,21.0,,6.461555228672303,0.0,0.0,0.10659281995453132,2025,monthly_mlp
+van cortlandt pool,level 2b,0.0,28.0,,3.8951033360411755,0.0,0.0,0.08567391469689939,2025,monthly_mlp
+van cortlandt pool,level 3,0.0,5.0,,6.960470162185127,0.0,0.0,0.027338845884466324,2025,monthly_mlp
+van cortlandt pool,level 4,0.0,3.0,,2.43686281853447,0.0,0.0,0.005742803185862852,2025,monthly_mlp
+van cortlandt pool,level 5,0.0,4.0,,-0.9282027453801049,0.0,0.0,-0.0029165836461275884,2025,monthly_mlp
+van cortlandt pool,tot,0.0,14.0,,0.3674152504633807,0.0,0.0,0.0040407018904063865,2025,monthly_mlp
+wagner college,adult,10.0,0.0,0.7680432485890984,,0.0,0.0,-0.0042574459456158455,2025,monthly_mlp
+wagner college,level 1,11.0,0.0,-1.387664564156912,,0.0,0.0,0.008461369293639708,2025,monthly_mlp
+wagner college,level 2,11.0,0.0,-0.04023403842594352,,0.0,0.0,0.00024532950259721663,2025,monthly_mlp

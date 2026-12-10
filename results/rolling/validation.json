@@ -1,0 +1,159 @@
+{
+  "split": "validation",
+  "n": 3783,
+  "selected_learner": "monthly_knn",
+  "metrics": {
+    "training_median": {
+      "mae": 5.003172085646312,
+      "rmse": 6.803518705229145
+    },
+    "pool_type_mean": {
+      "mae": 5.187051103110315,
+      "rmse": 7.131766984065872
+    },
+    "knn_mean": {
+      "mae": 4.7507114111429125,
+      "rmse": 6.387645827611624
+    },
+    "monthly_global_median": {
+      "mae": 5.01268834258525,
+      "rmse": 6.9643364761855775
+    },
+    "monthly_group_median": {
+      "mae": 4.996651636120989,
+      "rmse": 6.731348385528835
+    },
+    "monthly_knn": {
+      "mae": 4.715026273427803,
+      "rmse": 6.366328983936364
+    },
+    "monthly_boost": {
+      "mae": 5.122404317101506,
+      "rmse": 6.857341231863977
+    },
+    "monthly_blend": {
+      "mae": 4.797096339729854,
+      "rmse": 6.4130672178785035
+    },
+    "monthly_mlp": {
+      "mae": 4.903053686974265,
+      "rmse": 6.7733069790769695
+    },
+    "quarterly_global_median": {
+      "mae": 5.01268834258525,
+      "rmse": 6.9643364761855775
+    },
+    "quarterly_group_median": {
+      "mae": 5.0479307282741726,
+      "rmse": 6.7655048937926185
+    },
+    "quarterly_knn": {
+      "mae": 4.72439223369184,
+      "rmse": 6.369794053995942
+    },
+    "quarterly_boost": {
+      "mae": 5.2082113209806264,
+      "rmse": 6.92397947659616
+    },
+    "quarterly_blend": {
+      "mae": 4.849808953190377,
+      "rmse": 6.447988827982037
+    },
+    "quarterly_mlp": {
+      "mae": 4.846268210544116,
+      "rmse": 6.6396560301213
+    }
+  },
+  "fits": [
+    {
+      "cadence": "monthly",
+      "last_eligible_month": "2024-11",
+      "train_n": 9041,
+      "forecast_n": 273
+    },
+    {
+      "cadence": "monthly",
+      "last_eligible_month": "2024-12",
+      "train_n": 9577,
+      "forecast_n": 366
+    },
+    {
+      "cadence": "monthly",
+      "last_eligible_month": "2025-01",
+      "train_n": 9850,
+      "forecast_n": 328
+    },
+    {
+      "cadence": "monthly",
+      "last_eligible_month": "2025-02",
+      "train_n": 10216,
+      "forecast_n": 321
+    },
+    {
+      "cadence": "monthly",
+      "last_eligible_month": "2025-03",
+      "train_n": 10544,
+      "forecast_n": 372
+    },
+    {
+      "cadence": "monthly",
+      "last_eligible_month": "2025-04",
+      "train_n": 10865,
+      "forecast_n": 144
+    },
+    {
+      "cadence": "monthly",
+      "last_eligible_month": "2025-05",
+      "train_n": 11237,
+      "forecast_n": 533
+    },
+    {
+      "cadence": "monthly",
+      "last_eligible_month": "2025-06",
+      "train_n": 11381,
+      "forecast_n": 740
+    },
+    {
+      "cadence": "monthly",
+      "last_eligible_month": "2025-08",
+      "train_n": 12654,
+      "forecast_n": 2
+    },
+    {
+      "cadence": "monthly",
+      "last_eligible_month": "2025-09",
+      "train_n": 12654,
+      "forecast_n": 308
+    },
+    {
+      "cadence": "monthly",
+      "last_eligible_month": "2025-10",
+      "train_n": 12656,
+      "forecast_n": 396
+    },
+    {
+      "cadence": "quarterly",
+      "last_eligible_month": "2024-11",
+      "train_n": 9041,
+      "forecast_n": 967
+    },
+    {
+      "cadence": "quarterly",
+      "last_eligible_month": "2025-02",
+      "train_n": 10216,
+      "forecast_n": 837
+    },
+    {
+      "cadence": "quarterly",
+      "last_eligible_month": "2025-05",
+      "train_n": 11237,
+      "forecast_n": 1273
+    },
+    {
+      "cadence": "quarterly",
+      "last_eligible_month": "2025-08",
+      "train_n": 12654,
+      "forecast_n": 706
+    }
+  ]
+}

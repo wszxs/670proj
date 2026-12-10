@@ -1,0 +1,8 @@
+__pycache__/
+data/processed/
+.venv/
+poster/
+report/
+*.pdf
+*.docx
+results/paired/*.png
